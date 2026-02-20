@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-box{
+    width: 500px;
+    height: 400px;
+    background-color: blue;
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.main-box .box{
+    width: 49%;
+    height: 100%;
+}
+.main-box .box .box1{
+    width: 100%;
+    height: 70%;
+    background-color: orange;
+}
+.main-box .box .box2{
+    width: 100%;
+    height: 30%;
+    background-color: green;
+}

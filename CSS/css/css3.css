@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 90%;
+    height:80px;
+    background-color: gray;
+    margin: auto;
+}
+.menu{
+    background-color: black;
+    display: flex;
+    justify-content:end;
+    width: 90%;
+    height: 100%;
+    margin: auto;
+    margin-top: 5px;
+}
+.menu ul{
+    width: 40%;
+    height: 100%;
+    display: flex; 
+    justify-content: space-evenly;
+    list-style-type: none; 
+}
+.menu ul li a{
+   color: white;
+   padding-block: 15px;
+   display: block;
+   text-decoration: none;
+}
+
+main{
+   height: 400px;
+   width: 90%;
+   display: flex;
+   margin: auto;
+   margin-top: 10px;
+   gap:10px;
+   
+}
+main .side1{
+    width: 25%;
+    height: 100%;
+    background-color: yellow;
+}
+main section{
+    width: 50%;
+    height: 100%;
+    background-color:yellow;
+}
+main .side2{
+    width: 25%;
+    height: 100%;
+    background-color: rgb(215, 76, 215);
+}
+main section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content:end;
+    padding: 10px;
+}
+main section .aside{
+    width: 100%;
+    background-color:green;
+    height: 25%;
+}
+main section .aside:first-child{
+    background-color:yellow;
+    border: none;
+    
+}
+footer{
+    height: 50px;
+    background-color: blue;
+    width: 90%;
+    margin: auto;
+    margin-top: 10px;
+}
+footer a{
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+header ,.side1,.side2​​​ ,section, .aside , footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    text-transform: uppercase;   
+
+}
+header  , section,.aside,.side1,.side2 , footer{
+    border: 3px solid black;
+}
+/* ===== MENU HOVER ===== */
+.menu ul li a:hover{
+    background-color: orange;
+    color: black;
+    transition: 0.3s;
+}
+
+/* ===== MAIN CONTENT HOVER ===== */
+.side1:hover,
+.side2:hover,
+main section:hover{
+    background-color: orange;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* ===== ASIDE HOVER (only green ones) ===== */
+main section .aside:hover{
+    background-color: red;
+    transition: 0.3s;
+}
+
+/* ===== HEADER & FOOTER HOVER ===== */
+header:hover{
+    background-color: darkgray;
+    transition: 0.3s;
+}
+
+footer:hover{
+    background-color: navy;
+    transition: 0.3s;
+}
+

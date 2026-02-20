@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./tesla.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg class="tds-icon tds-icon-logo-wordmark tds-site-logo-icon" viewBox="0 0 342 35" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M0 .1a9.7 9.7 0 0 0 7 7h11l.5.1v27.6h6.8V7.3L26 7h11a9.8 9.8 0 0 0 7-7H0zm238.6 0h-6.8v34.8H263a9.7 9.7 0 0 0 6-6.8h-30.3V0zm-52.3 6.8c3.6-1 6.6-3.8 7.4-6.9l-38.1.1v20.6h31.1v7.2h-24.4a13.6 13.6 0 0 0-8.7 7h39.9v-21h-31.2v-7zm116.2 28h6.7v-14h24.6v14h6.7v-21h-38zM85.3 7h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7m0 13.8h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7m0 14.1h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7M308.5 7h26a9.6 9.6 0 0 0 7-7h-40a9.6 9.6 0 0 0 7 7"></path></svg>
+        </div>
+            <div class="menu">
+            <ul>
+                <li><a href="">Vehicles</a></li>
+                <li><a href="">Engery</a></li>
+                <li><a href="">charging</a></li>
+                <li><a href="">Discover</a></li>
+                <li><a href="">Shopr</a></li>
+            </ul>
+        </div>
+        <div class="icon">
+            <ul>
+                <li><a href=""><i class="bi bi-question-circle"></i></a></li>
+                <li><a href=""><i class="bi bi-globe"></i></a></li>
+                <li> <a href=""><i class="bi bi-person-circle"></i></a></li>
+            </ul> 
+        </div>
+        <div class="menu-icon">
+            <i class="bi bi-list"></i>
+        </div>
+    </header>
+     <div class="slide">
+           <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+          <div class="swiper-slide">
+                    <video
+                preload="none"
+                poster="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Carousel-FSD-Supervised-Tablet-Poster.jpg"
+                autoplay=""
+                muted=""
+                playsinline=""
+                loop=""
+                class="tcl-react-media__asset"
+                crossorigin=""
+                src="https://digitalassets.tesla.com/tesla-contents/video/upload/f_auto,q_auto:best/Homepage-Promo-Carousel-FSD-Supervised-Tablet.mp4">
+            </video>
+    </div>
+    <div class="swiper-slide"><img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Desktop-US-CA-MX.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Meet-Model-Y-Desktop.jpg" alt=""></div>
+     </div>
+    <div  style="color: gray; background-color: rgba(0, 0, 0, 0.627); padding: 5px;  border-radius: 50%;" class="swiper-button-next"></div>
+    <div  style="color: gray; background-color: rgba(0, 0, 0, 0.627); padding: 5px;  border-radius: 50%;" class="swiper-button-prev"></div>
+  </div>
+  <div class="positoin">
+       <h1>Model3</h1>
+       <h3>2.99% APR avialable</h3>
+    <div class="button">
+                <button>order now</button>
+                <button>view inventory</button>
+     </div>
+  </div>``
+ </div>
+</body>
+ <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      rewind: true,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+</html>
